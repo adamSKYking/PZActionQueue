@@ -1,0 +1,14 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+
+# Editor folders
+.vscode/
+.idea/
+
+# Local packaging output (if we ever zip a build for testing)
+/build/
+/dist/
+*.zip
