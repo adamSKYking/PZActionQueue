@@ -1,5 +1,4 @@
 name=PZActionQueue
-poster=poster.png
 description=Visualize, reorder, cancel, and add to your character's queued actions.
 id=PZActionQueue
 versionMin=42.0
